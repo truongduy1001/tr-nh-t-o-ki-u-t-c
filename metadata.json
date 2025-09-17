@@ -1,0 +1,5 @@
+{
+  "name": "FAKE TÓC + FACE",
+  "description": "Upload a portrait photo to generate a 3x3 grid of the same person with nine different hairstyles. The app maintains facial consistency and applies a solid blue background for a uniform look.",
+  "requestFramePermissions": []
+}
